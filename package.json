@@ -1,0 +1,12 @@
+{
+  "name": "flight-reservation-system",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Avion — premium travel booking landing page",
+  "scripts": {
+    "dev": "npm run dev --prefix Frontend",
+    "build": "npm run build --prefix Frontend",
+    "lint": "npm run lint --prefix Frontend",
+    "preview": "npm run preview --prefix Frontend"
+  }
+}
